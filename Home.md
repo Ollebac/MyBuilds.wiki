@@ -13,15 +13,18 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values or additional information |
 
 Heading 2
-![cute bunny](https://github.com/AndreB4/Markdown-Markdown-/assets/156458030/651a528c-89b4-46ef-bd26-484151877bf0)
+![cute bunny](https://github.com/AndreB4/Markdown-Markdown-/assets/156458030/651a528c-89b4-46ef-bd26-484151877bf0);
 
 Heading 3
-<div align=“Center”>
-    <a href=“[https://www.youtube.com/watch?v=JHm3kVMITmI”>](https://www.youtube.com/watch?v=JHm3kVMITmI%E2%80%9D%3E)
-        <img src=“https://www.instructionalsolutions.com/hubfs/how-to-become-a-technical-writer-beginners-guide.jpg” (https://www.instructionalsolutions.com/hubfs/how-to-become-a-technical-writer-beginners-guide.jpg%E2%80%9D) style=“width:100%;”>
 
-    </a>
+![cute bunny](https://github.com/AndreB4/Markdown-Markdown-/assets/156458030/651a528c-89b4-46ef-bd26-484151877bf0)
+
+
+<div>
+    <img src=“https://i.imgur.com/qujKsDo.png” alt="WHERE IMAGE GO" />
 </div>
+
+
 
 
 
